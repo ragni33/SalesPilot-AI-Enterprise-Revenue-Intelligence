@@ -1,74 +1,233 @@
+
 # SalesPilot AI
+### Enterprise Revenue Intelligence & Sales Automation
 
 **See the opportunity. Understand the risk. Move with intelligence.**
 
-An interactive front-end prototype of a revenue intelligence platform for complex B2B sales. It shows why opportunities progress, where deals become vulnerable, and what a person could do about it.
+![React](https://img.shields.io/badge/React-18-blue)
+![TypeScript](https://img.shields.io/badge/TypeScript-Frontend-blue)
+![Vite](https://img.shields.io/badge/Vite-Build-purple)
+![License](https://img.shields.io/badge/License-MIT-green)
+![Status](https://img.shields.io/badge/Status-Interactive_Prototype-orange)
 
-> **What this is not.** Companies, people and figures are invented. AI output is simulated with fixed rules and templates. Forecasts are illustrative. No message is sent and no external system is connected. There are no customers, deployments or measured business results behind it.
+## Project Overview
 
-## Three core experiences
+SalesPilot AI is an interactive enterprise revenue intelligence prototype designed for complex B2B sales environments.
 
-| Experience | What it does |
+The platform explores how intelligent automation, data visualization, simulated AI and decision-support systems can help organizations understand revenue opportunities, identify deal risks and improve strategic sales planning.
+
+## Business Challenges
+
+- Fragmented sales and customer information
+- Limited visibility into revenue opportunities
+- Manual sales pipeline management
+- Complex deal evaluation
+- Uncertainty in revenue forecasting
+- Repetitive customer communication
+- Disconnected sales operations
+
+SalesPilot AI brings these workflows together within a unified enterprise interface.
+
+## Application Showcase
+
+### 01 — Revenue Command Center
+
+A centralized workspace for monitoring revenue performance, sales operations and strategic business metrics.
+
+![Revenue Command Center](01-revenue-command-center.png)
+
+### 02 — Revenue Opportunity Map
+
+An interactive network connecting business units, products, deals and customer accounts.
+
+Explore opportunities by territory, value and risk, and examine customer relationships and commercial signals.
+
+![Revenue Opportunity Map](02-revenue-opportunity-map.png)
+
+### 03 — Intelligent Sales Pipeline
+
+Manage opportunities, monitor deal progression and explore approval-based sales workflows.
+
+Changes to the pipeline are reflected across the application's shared state.
+
+![Intelligent Sales Pipeline](03-intelligent-sales-pipeline.png)
+
+### 04 — Deal Intelligence Room
+
+A dedicated workspace for individual deals, including:
+
+- Deal milestones
+- Evidence-based risk scores
+- Stakeholder influence maps
+- Negotiation insights
+- Objection management
+- Suggested actions
+- Decision history
+
+![Deal Intelligence Room](04-deal-intelligence-room.png)
+
+### 05 — Revenue Scenario Simulator
+
+Explore alternative revenue outcomes by adjusting probabilities, dates, deal values, conversion rates and targets.
+
+The simulator calculates probability distributions, explains forecast changes and compares saved scenarios.
+
+![Revenue Scenario Simulator](05-revenue-scenario-simulator.png)
+
+### 06 — AI Sales Communication Copilot
+
+A simulated AI communication assistant supporting English and German sales workflows.
+
+Designed to demonstrate how AI-assisted communication could reduce repetitive work while maintaining human oversight.
+
+![AI Sales Communication Copilot](06-ai-sales-communication-copilot.png)
+
+## Application Modules
+
+| Module | Purpose |
 | --- | --- |
-| **Revenue Opportunity Map** | A network from business unit through product and open deal to account. Trace a path, filter by territory, value or risk, then open one account to see its people, products and risk signals. |
-| **Revenue Scenario Simulator** | Change probabilities, dates, values, conversion and targets. The page computes the exact probability distribution of the quarter, explains what moved the forecast, and compares saved scenarios. |
-| **Deal Intelligence Room** | One workspace per deal: milestones, risk score with evidence, influence map, negotiation, objections, suggested actions, notes and decision history. |
+| Command Center | Executive revenue intelligence |
+| Opportunity Map | Commercial relationship visualization |
+| Pipeline | Opportunity lifecycle management |
+| Accounts | Customer account intelligence |
+| Deal Room | Deal-level decision support |
+| Simulator | Revenue scenario analysis |
+| Copilot | Bilingual simulated AI communication |
+| Automation | Workflow execution simulation |
+| Analytics | Sales performance analysis |
+| Governance | Role-based interaction and oversight |
 
-## Modules
+All modules share one application state. Closing a deal in the pipeline updates the quarter bar, territory table, simulator and analytics.
 
-Command, Opportunity Map, Pipeline, Accounts, Deal Room, Simulator, Copilot (English and German), Automation, Analytics, Governance.
+## Enterprise Design System
 
-All modules read one state. Close a deal in the pipeline and the quarter bar, territory table, simulator and analytics follow.
+The application uses a consistent visual language to distinguish different types of intelligence:
 
-## One colour rule
+- **Silver — Booked:** Signed contracts and recorded history.
+- **Blue — Calculated:** Transparent, deterministic calculations.
+- **Violet, hatched — Simulated AI:** Clearly labelled AI-generated simulations.
 
-- **Silver is booked.** Signed contracts and recorded history.
-- **Blue is calculated.** Deterministic arithmetic, open to inspection.
-- **Violet, hatched, is simulated AI.** Always labelled.
+This approach supports transparency and helps distinguish recorded information from calculations and simulated recommendations.
 
-## Run it
+## Illustrative Revenue Metrics
 
-Requires Node.js 22.12 or newer. No API keys are needed.
+### Q4 2026
+
+| Metric | Value |
+| --- | ---: |
+| Revenue Target | €14,280,000 |
+| Closed Revenue | €5,090,000 |
+| Weighted Pipeline | €8,108,500 |
+| Revenue Forecast | €13,198,500 |
+
+These fictional starting values are covered by unit tests, including territory-level reconciliation.
+
+## Technology Stack
+
+| Technology | Application |
+| --- | --- |
+| React 18 | Interactive user interface |
+| TypeScript | Type-safe application development |
+| Vite | Development and build tooling |
+| Vitest | Unit testing |
+| SVG | Custom charts and network visualizations |
+| Archivo | Interface typography |
+
+## Getting Started
+
+Requires Node.js 22.12 or newer.
+
+No API keys are required.
 
 ```bash
 npm ci
-npm run dev            # development server
-npm test               # unit tests
+npm run dev
+npm test
 npm run typecheck
-npm run build          # static site in dist/app
-npm run build:single   # one self-contained file: dist/single/index.html
+npm run build
+npm run build:single
 ```
 
-## Try this
+The standard build generates a static application in `dist/app`.
 
-1. **Pipeline:** drag *EdgeGate retrofit* to Closed won and watch the quarter bar. Then try *LineSight rollout*: at €1.84M it needs approval first.
-2. **Simulator:** move *LineSight rollout* to January, turn on the simulated AI overlay, save the scenario and propose it for the pipeline.
-3. **Opportunity Map:** select *Ashcombe Mutual* and open the relationship view.
-4. **Automation:** run a rule with "Fail every attempt", then retry it from the history.
-5. **Governance:** switch to the Viewer role and try to edit a deal.
+The single-file build generates a self-contained application at `dist/single/index.html`.
 
-## Starting figures, Q4 2026
+## Interactive Demonstration
 
-| | |
-| --- | --- |
-| Target | €14,280,000 |
-| Closed | €5,090,000 |
-| Weighted pipeline | €8,108,500 |
-| Forecast | €13,198,500 |
+1. **Pipeline:** Drag EdgeGate retrofit to Closed won and observe the quarter bar. Try LineSight rollout, which requires approval at €1.84M.
+2. **Simulator:** Move LineSight rollout to January, enable the simulated AI overlay, save the scenario and propose it for the pipeline.
+3. **Opportunity Map:** Select Ashcombe Mutual and explore its relationship view.
+4. **Automation:** Execute a rule with "Fail every attempt", then retry it from the execution history.
+5. **Governance:** Switch to the Viewer role and attempt to edit a deal.
 
-A unit test pins these values, and another checks that the territories add up to them.
+## Potential Business Value
+
+- Improved visibility into commercial operations
+- More informed revenue planning
+- Better opportunity prioritization
+- Reduced repetitive administrative workflows
+- Centralized sales intelligence
+- Transparent decision-support mechanisms
+- Human oversight of AI-assisted workflows
+
+These are intended business benefits, not measured production results.
+
+## Enterprise Use Cases
+
+- B2B sales organizations
+- SaaS companies
+- Revenue operations teams
+- Business development departments
+- Enterprise account management
+- Sales consulting organizations
 
 ## Documentation
 
-- [Architecture](docs/ARCHITECTURE.md)
-- [Simulated capabilities](docs/SIMULATED_CAPABILITIES.md)
-- [Backend roadmap](docs/BACKEND_ROADMAP.md)
-- [Design system](docs/DESIGN_SYSTEM.md)
+- [Application Architecture](ARCHITECTURE.md)
+- [Simulated Capabilities](SIMULATED_CAPABILITIES.md)
+- [Backend Roadmap](BACKEND_ROADMAP.md)
+- [Design System](DESIGN_SYSTEM.md)
 
-## Stack
+## Future Development Opportunities
 
-React 18, TypeScript, Vite and Vitest. Charts and graphs are drawn with SVG, without a chart library. The font is Archivo (SIL Open Font License).
+- Live CRM integrations
+- LLM-powered sales assistants
+- Backend APIs and persistent storage
+- Predictive revenue analytics
+- Enterprise authentication and authorization
+- Production-grade workflow automation
+- Enterprise security and monitoring
 
-## Licence
+## Responsible AI & Project Limitations
 
-MIT. Names of third-party products belong to their owners. Their mention describes possible integrations and does not imply a partnership.
+SalesPilot AI is an interactive frontend prototype developed for portfolio and demonstration purposes.
+
+- All companies, people and financial figures are fictional.
+- AI outputs are simulated using fixed rules and templates.
+- Revenue forecasts are illustrative.
+- No external enterprise systems are connected.
+- No customer messages are actually sent.
+- No production deployments or measured business outcomes are claimed.
+
+The project demonstrates how enterprise AI solutions could be designed with transparency, human oversight and responsible automation.
+
+## About the Author
+
+**Ragni Chawala**
+
+M.Sc. Artificial Intelligence  
+Brandenburg University of Technology Cottbus–Senftenberg, Germany
+
+Focused on Applied AI, Enterprise AI Solutions, Intelligent Automation and AI-driven Business Transformation.
+
+[LinkedIn](https://www.linkedin.com/in/ragni-chawla-385245198/) | [GitHub](https://github.com/ragni33)
+
+---
+
+**SalesPilot AI — Project 04 | Enterprise AI Portfolio Series**
+
+## License
+
+MIT License.
+
+Third-party product names belong to their respective owners. References to potential integrations do not imply partnerships or affiliations.

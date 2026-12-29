@@ -1,0 +1,10 @@
+/* SalesPilot AI design tokens. Silver = booked, blue = calculated, violet (hatched) = simulated AI. */
+.sp {
+  --bg: #08090c; --pane: #0f1116; --raise: #151820; --hover: #1c202a; --line: #2a2f3b; --line-strong: #434a5a;
+  --text: #e9ecf3; --muted: #a3abbb; --faint: #8b93a4;
+  --silver: #c9d0dc; --blue: #2f6bff; --blue-text: #8fb0ff; --blue-wash: #14203f; --violet: #a27bff; --violet-text: #c3abff; --violet-wash: #1f1933;
+  --clear: #5cc9a0; --watch: #f2b04a; --exposed: #ff7a7f;
+  --hatch: repeating-linear-gradient(135deg, #a27bff 0 3px, #6d4fc0 3px 6px);
+  --font: 'Archivo Variable', Archivo, 'Helvetica Neue', Arial, sans-serif;
+  --r: 3px;
+}

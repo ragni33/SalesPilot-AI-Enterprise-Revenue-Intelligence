@@ -1,0 +1,10 @@
+import type { Rule } from '../types';
+
+export const defaultRules: Rule[] = [
+  { id: 'R-1', name: 'Follow up after two quiet weeks', category: 'Follow-up reminder', entity: 'deal', match: 'all', conditions: [{ field: 'daysSinceActivity', op: 'gt', value: 14 }, { field: 'probability', op: 'gt', value: 20 }], action: { type: 'task', text: 'Contact {account} about {deal}', dueInDays: 2 }, active: true },
+  { id: 'R-2', name: 'Stalled deal alert', category: 'Stalled deal', entity: 'deal', match: 'all', conditions: [{ field: 'daysInStage', op: 'gt', value: 45 }, { field: 'value', op: 'gt', value: 500000 }], action: { type: 'notify', text: '{deal} has been in the same stage for {daysInStage} days', dueInDays: 0 }, active: true },
+  { id: 'R-3', name: 'Renewal in the next 60 days', category: 'Contract renewal', entity: 'account', match: 'all', conditions: [{ field: 'daysToRenewal', op: 'lt', value: 60 }], action: { type: 'task', text: 'Prepare renewal conversation with {account}', dueInDays: 5 }, active: true },
+  { id: 'R-4', name: 'Missing deal information', category: 'Missing CRM information', entity: 'deal', match: 'any', conditions: [{ field: 'nextStepMissing', op: 'eq', value: true }, { field: 'buyerMissing', op: 'eq', value: true }], action: { type: 'task', text: 'Complete the record for {deal}', dueInDays: 3 }, active: true },
+  { id: 'R-5', name: 'Assign new leads by territory', category: 'Lead assignment', entity: 'deal', match: 'all', conditions: [{ field: 'ownerMissing', op: 'eq', value: true }, { field: 'stage', op: 'eq', value: 'qualification' }], action: { type: 'assign', text: 'Assign {deal} to the {territory} owner', dueInDays: 0 }, active: false },
+  { id: 'R-6', name: 'Executive review for exposed large deals', category: 'Approval workflow', entity: 'deal', match: 'all', conditions: [{ field: 'riskScore', op: 'gt', value: 59 }, { field: 'value', op: 'gt', value: 1000000 }], action: { type: 'approval', text: 'Review {deal} with the regional director', dueInDays: 3 }, active: false },
+];
